@@ -1,0 +1,32 @@
+package com.mylive.entity.vo;
+
+public class VideoStatusCountInfoVO {
+    private Integer auditPassCount;
+
+    public Integer getAuditPassCount() {
+        return auditPassCount;
+    }
+
+    public void setAuditPassCount(Integer auditPassCount) {
+        this.auditPassCount = auditPassCount;
+    }
+
+    public Integer getAuditFailCount() {
+        return auditFailCount;
+    }
+
+    public void setAuditFailCount(Integer auditFailCount) {
+        this.auditFailCount = auditFailCount;
+    }
+
+    public Integer getInProgress() {
+        return inProgress;
+    }
+
+    public void setInProgress(Integer inProgress) {
+        this.inProgress = inProgress;
+    }
+
+    private Integer auditFailCount;
+    private Integer inProgress;
+}
