@@ -139,7 +139,7 @@ public class UserFocusServiceImpl implements UserFocusService {
     @Override
     public void focusUser(String userId, String focusUserId) {
         if (userId.equals(focusUserId)){
-			throw new RuntimeException("不能关注自己");
+			throw new BusinessException("不能关注自己");
 		}
 
 		UserFocus dbInfo = userFocusMapper.selectByUserIdAndFocusUserId(userId, focusUserId);

@@ -8,6 +8,7 @@ import com.mylive.entity.enums.*;
 import com.mylive.entity.po.UserAction;
 import com.mylive.entity.po.VideoInfo;
 import com.mylive.entity.po.VideoInfoFile;
+import com.mylive.entity.po.VideoInfoPost;
 import com.mylive.entity.query.UserActionQuery;
 import com.mylive.entity.query.VideoInfoFileQuery;
 import com.mylive.entity.query.VideoInfoQuery;
@@ -17,7 +18,9 @@ import com.mylive.entity.vo.VideoInfoResultVO;
 import com.mylive.exception.BusinessException;
 import com.mylive.service.UserActionService;
 import com.mylive.service.VideoInfoFileService;
+import com.mylive.service.VideoInfoPostService;
 import com.mylive.service.VideoInfoService;
+import com.mylive.utils.CopyTools;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.validation.annotation.Validated;
 import org.springframework.web.bind.annotation.RequestMapping;
@@ -37,6 +40,9 @@ public class VideoController extends ABaseController{
 
     @Resource
     private VideoInfoFileService videoInfoFileService;
+
+    @Resource
+    private VideoInfoPostService videoInfoPostService;
 
     @Resource
     private VideoInfoService videoInfoService;
@@ -74,12 +80,26 @@ public class VideoController extends ABaseController{
 
     @RequestMapping("/getVideoInfo")
     public ResponseVO getVideoInfo(@NotEmpty String videoId) {
-        VideoInfo videoInfo = videoInfoService.getVideoInfoByVideoId(videoId);
+        TokenUserInfoDto tokenUserInfoDto = getTokenUserInfoDto();
+        VideoInfo videoInfo = null;
+        
+        // 首先尝试从正式表获取已审核通过的视频
+        videoInfo = videoInfoService.getVideoInfoByVideoId(videoId);
+        
+        // 如果正式表没有且用户已登录，检查是否是视频所有者
+        if (videoInfo == null && tokenUserInfoDto != null) {
+            VideoInfoPost videoInfoPost = videoInfoPostService.getVideoInfoPostByVideoId(videoId);
+            // 如果是视频所有者，允许预览自己的未审核视频
+            if (videoInfoPost != null && videoInfoPost.getUserId().equals(tokenUserInfoDto.getUserId())) {
+                videoInfo = CopyTools.copy(videoInfoPost, VideoInfo.class);
+            }
+        }
+        
         if (videoInfo == null){
             throw new BusinessException(ResponseCodeEnum.CODE_404);
         }
-        TokenUserInfoDto tokenUserInfoDto = getTokenUserInfoDto();
-        List<UserAction> userActionList =new  ArrayList();
+        
+        List<UserAction> userActionList = new ArrayList<>();
 
         if (tokenUserInfoDto != null){
             UserActionQuery userActionQuery = new UserActionQuery();

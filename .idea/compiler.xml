@@ -11,13 +11,17 @@
         <module name="easylive-web" />
       </profile>
     </annotationProcessing>
-    <bytecodeTargetLevel target="21" />
+    <bytecodeTargetLevel target="21">
+      <module name="easylive" target="1.8" />
+      <module name="mymall-web" target="1.5" />
+    </bytecodeTargetLevel>
   </component>
   <component name="JavacSettings">
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
       <module name="easylive-admin" options="-parameters" />
       <module name="easylive-common" options="-parameters" />
       <module name="easylive-web" options="-parameters" />
+      <module name="mymall-web" options="" />
     </option>
   </component>
 </project>

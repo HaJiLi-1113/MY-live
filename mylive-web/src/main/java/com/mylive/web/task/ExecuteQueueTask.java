@@ -15,15 +15,18 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Component;
 
 import javax.annotation.PostConstruct;
+import javax.annotation.PreDestroy;
 import javax.annotation.Resource;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
+import java.util.concurrent.TimeUnit;
 
 import static com.mylive.entity.constants.Constants.TWO;
 
 @Component
 @Slf4j
 public class ExecuteQueueTask {
+    private volatile boolean running = true;
     private ExecutorService executorService= Executors.newFixedThreadPool(TWO);
 
     @Resource
@@ -41,7 +44,7 @@ public class ExecuteQueueTask {
     @PostConstruct
     public void consumTransferQueue(){
         executorService.execute(()->{
-            while (true){
+            while (running){
                 try {
                     VideoInfoFilePost videoInfoFile = (VideoInfoFilePost) redisComponent.getFile4TransferQueue();
                     if (videoInfoFile== null){
@@ -51,8 +54,13 @@ public class ExecuteQueueTask {
                     videoInfoPostService.transferVideoFile(videoInfoFile);
                 } catch (Exception e) {
                     log.error("获取转码文件队列信息失败", e);
+                    // 如果是应用关闭导致的异常，退出循环
+                    if (!running) {
+                        break;
+                    }
                 }
             }
+            log.info("转码文件队列消费线程已停止");
         });
     }
 
@@ -60,7 +68,7 @@ public class ExecuteQueueTask {
     @PostConstruct
     public void consumVideoPlayQueue(){
         executorService.execute(()->{
-            while (true){
+            while (running){
                 try {
                     VideoPlayInfoDto videoPlayInfoDto = (VideoPlayInfoDto) redisComponent.getVideoPlay4VideoPlayQueue();
                     if (videoPlayInfoDto== null){
@@ -82,12 +90,32 @@ public class ExecuteQueueTask {
 
                 } catch (Exception e) {
                     log.error("获取视频播放文件队列信息失败", e);
+                    // 如果是应用关闭导致的异常，退出循环
+                    if (!running) {
+                        break;
+                    }
                 }
             }
+            log.info("视频播放队列消费线程已停止");
         });
     }
     
-
-
+    @PreDestroy
+    public void shutdown() {
+        log.info("开始关闭队列消费任务");
+        running = false;
+        executorService.shutdown();
+        try {
+            if (!executorService.awaitTermination(30, TimeUnit.SECONDS)) {
+                log.warn("线程池未能在30秒内关闭，强制关闭");
+                executorService.shutdownNow();
+            }
+        } catch (InterruptedException e) {
+            log.warn("等待线程池关闭时被中断");
+            executorService.shutdownNow();
+            Thread.currentThread().interrupt();
+        }
+        log.info("队列消费任务已关闭");
+    }
 
 }

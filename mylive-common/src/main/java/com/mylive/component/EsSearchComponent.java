@@ -1,6 +1,7 @@
 package com.mylive.component;
 
 import com.mylive.entity.config.AppConfig;
+import com.mylive.entity.config.EsConfiguration;
 import com.mylive.entity.constants.Constants;
 import com.mylive.entity.dto.VideoInfoDto;
 import com.mylive.entity.enums.PageSize;
@@ -59,19 +60,35 @@ public class EsSearchComponent {
 
     @Resource
     private SerInfoMapper serInfoMapper;
+    
+    @Resource
+    private EsConfiguration esConfiguration;
+    
+    private boolean isEsAvailable() {
+        return esConfiguration != null && esConfiguration.isEsAvailable() && restHighLevelClient != null;
+    }
 
     private Boolean isExistIndex(){
+        if (!isEsAvailable()) {
+            log.warn("Elasticsearch不可用，跳过索引检查");
+            return false;
+        }
         GetIndexRequest getIndexRequest = new GetIndexRequest(appConfig.getEsIndexVideoName());
         try {
             return restHighLevelClient.indices().exists(getIndexRequest, RequestOptions.DEFAULT);
         } catch (IOException e) {
-            throw new BusinessException("es异常");
+            log.error("检查ES索引存在性时发生异常", e);
+            return false;
         }
     }
 
     public void createIndex() {
+        if (!isEsAvailable()) {
+            log.warn("Elasticsearch不可用，跳过索引创建");
+            return;
+        }
+        
         try {
-
             if (isExistIndex()){
                 return;
             }
@@ -133,30 +150,35 @@ public class EsSearchComponent {
             CreateIndexResponse response = restHighLevelClient.indices().create(request, RequestOptions.DEFAULT);
             Boolean acknowledged =response.isAcknowledged();
             if ( !acknowledged ){
-                throw new BusinessException("初始化es失败");
+                log.warn("ES索引创建未被确认");
             }
-        } catch (IOException e) {
+            log.info("Elasticsearch索引创建成功: {}", appConfig.getEsIndexVideoName());
+        } catch (Exception e) {
             log.error("初始化es异常",e);
-            throw new BusinessException("初始化es异常");
+            // 不抛出异常，允许应用在ES不可用时继续运行
         }
-
     }
     public void saveDoc(VideoInfo videoInfo){
+        if (!isEsAvailable()) {
+            log.debug("Elasticsearch不可用，跳过文档保存");
+            return;
+        }
+        
         try {
-
             if (docExist(videoInfo.getVideoId())){
                 updateDoc(videoInfo);
             }else {
-            VideoInfoDto videoInfoEsDto = CopyTools.copy(videoInfo,VideoInfoDto.class);
-            videoInfoEsDto.setCollectCount(0);
-            videoInfoEsDto.setPlaycount(0);
-            videoInfoEsDto.setDanmucount(0);
-            IndexRequest indexRequest = new IndexRequest(appConfig.getEsIndexVideoName());
-            indexRequest.id(videoInfo.getVideoId()).source(JsonUtils.convertObj2Json(videoInfoEsDto), XContentType.JSON);
-            restHighLevelClient.index(indexRequest, RequestOptions.DEFAULT);}
-        } catch (IOException e) {
+                VideoInfoDto videoInfoEsDto = CopyTools.copy(videoInfo,VideoInfoDto.class);
+                videoInfoEsDto.setCollectCount(0);
+                videoInfoEsDto.setPlaycount(0);
+                videoInfoEsDto.setDanmucount(0);
+                IndexRequest indexRequest = new IndexRequest(appConfig.getEsIndexVideoName());
+                indexRequest.id(videoInfo.getVideoId()).source(JsonUtils.convertObj2Json(videoInfoEsDto), XContentType.JSON);
+                restHighLevelClient.index(indexRequest, RequestOptions.DEFAULT);
+            }
+        } catch (Exception e) {
             log.error("保存es异常",e);
-            throw new BusinessException("保存es异常");
+            // 不抛出异常，允许应用在ES不可用时继续运行
         }
     }
     private Boolean docExist(String id) throws IOException {
@@ -193,8 +215,12 @@ public class EsSearchComponent {
     }
 
     public void updateDocCount(String videoId,String  fieldName ,Integer count){
+        if (!isEsAvailable()) {
+            log.debug("Elasticsearch不可用，跳过文档计数更新");
+            return;
+        }
+        
         try {
-
             UpdateRequest updateRequest = new UpdateRequest(appConfig.getEsIndexVideoName(),videoId);
             Script script = new Script(ScriptType.INLINE, "painless",
                     "ctx._source." + fieldName + " += params.count",
@@ -203,21 +229,33 @@ public class EsSearchComponent {
             restHighLevelClient.update(updateRequest, RequestOptions.DEFAULT);
         } catch (Exception e) {
             log.error("更新数量到es异常",e);
-            throw new BusinessException("更新数量到es异常");
+            // 不抛出异常，允许应用在ES不可用时继续运行
         }
     }
 
     public void delDoc(String videoId){
+        if (!isEsAvailable()) {
+            log.debug("Elasticsearch不可用，跳过文档删除");
+            return;
+        }
+        
         try {
             DeleteRequest deleteRequest = new DeleteRequest(appConfig.getEsIndexVideoName(),videoId);
             restHighLevelClient.delete(deleteRequest, RequestOptions.DEFAULT);
         } catch (Exception e) {
             log.error("删除es异常",e);
-            throw new BusinessException("删除es异常");
+            // 不抛出异常，允许应用在ES不可用时继续运行
         }
     }
 
     public PaginationResultVO<VideoInfo> search(Boolean highLight,String keyword,Integer orderType,Integer pageNo,Integer pageSize){
+        if (!isEsAvailable()) {
+            log.warn("Elasticsearch不可用，返回空结果");
+            // ES不可用时返回空结果
+            return new PaginationResultVO<>(0, pageSize != null ? pageSize : PageSize.SIZE20.getSize(), 
+                                          pageNo != null ? pageNo : Constants.ONE, 0, new ArrayList<>());
+        }
+        
         try {
             SearchOrderTypeEnum searchOrderTypeEnum = SearchOrderTypeEnum.getByType(orderType);
 
@@ -279,7 +317,9 @@ public class EsSearchComponent {
 
         }catch (Exception e){
             log.error("查询视频到es失败",e);
-            throw new BusinessException("查询视频到es失败");
+            // ES查询失败时返回空结果而不是抛异常
+            return new PaginationResultVO<>(0, pageSize != null ? pageSize : PageSize.SIZE20.getSize(), 
+                                          pageNo != null ? pageNo : Constants.ONE, 0, new ArrayList<>());
         }
 
 

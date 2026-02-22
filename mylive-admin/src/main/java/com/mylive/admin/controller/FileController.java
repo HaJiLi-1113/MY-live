@@ -7,8 +7,10 @@ import com.mylive.entity.dto.VideoPlayInfoDto;
 import com.mylive.entity.enums.DateTimePatternEnum;
 import com.mylive.entity.enums.ResponseCodeEnum;
 import com.mylive.entity.po.VideoInfoFile;
+import com.mylive.entity.po.VideoInfoFilePost;
 import com.mylive.entity.vo.ResponseVO;
 import com.mylive.exception.BusinessException;
+import com.mylive.service.VideoInfoFilePostService;
 import com.mylive.service.VideoInfoFileService;
 import com.mylive.utils.DateUtil;
 import com.mylive.utils.FFmpegUtils;
@@ -45,6 +47,9 @@ public class FileController extends ABaseController{
     private RedisComponent redisComponent;
     @Resource
     private VideoInfoFileService videoInfoFileService;
+    
+    @Resource
+    private VideoInfoFilePostService videoInfoFilePostService;
 
 
     @RequestMapping("/uploadImage")
@@ -103,8 +108,43 @@ public class FileController extends ABaseController{
 
     @RequestMapping("/videoResource/{fileId}")
     public void videoResource(HttpServletResponse response,@PathVariable @NotEmpty String fileId)  {
-        VideoInfoFile videoInfoFile =videoInfoFileService.getVideoInfoFileByFileId(fileId);
+        // 首先查询正式表
+        VideoInfoFile videoInfoFile = videoInfoFileService.getVideoInfoFileByFileId(fileId);
+        
+        // 如果正式表没有找到，查询投稿表（用于审核预览）
+        VideoInfoFilePost videoInfoFilePost = null;
+        if (videoInfoFile == null) {
+            videoInfoFilePost = videoInfoFilePostService.getVideoInfoFilePostByFileId(fileId);
+            if (videoInfoFilePost != null) {
+                // 将投稿表对象转换为正式表对象
+                videoInfoFile = new VideoInfoFile();
+                videoInfoFile.setFileId(videoInfoFilePost.getFileId());
+                videoInfoFile.setUserId(videoInfoFilePost.getUserId());
+                videoInfoFile.setVideoId(videoInfoFilePost.getVideoId());
+                videoInfoFile.setFileName(videoInfoFilePost.getFileName());
+                videoInfoFile.setFileIndex(videoInfoFilePost.getFileIndex());
+                videoInfoFile.setFileSize(videoInfoFilePost.getFileSize());
+                videoInfoFile.setFilePath(videoInfoFilePost.getFilePath());
+                videoInfoFile.setDuration(videoInfoFilePost.getDuration());
+                log.info("从投稿表找到fileId为{}的视频文件记录，用于审核预览", fileId);
+            }
+        }
+        
+        // 添加空值检查
+        if (videoInfoFile == null) {
+            log.error("未找到fileId为{}的视频文件记录", fileId);
+            response.setStatus(HttpServletResponse.SC_NOT_FOUND);
+            return;
+        }
+        
         String filePath = videoInfoFile.getFilePath();
+        // 添加文件路径空值检查
+        if (StringTools.isEmpty(filePath)) {
+            log.error("fileId为{}的视频文件路径为空", fileId);
+            response.setStatus(HttpServletResponse.SC_NOT_FOUND);
+            return;
+        }
+        
         readFile(response, filePath+"/"+ M3U8_NAME);
         // 更新视频的阅读信息
         VideoPlayInfoDto videoPlayInfoDto = new VideoPlayInfoDto();
@@ -121,7 +161,35 @@ public class FileController extends ABaseController{
 
     @RequestMapping("/videoResource/{fileId}/{ts}")
     public void videoResourceTs(HttpServletResponse response,@PathVariable @NotEmpty String fileId,@PathVariable @NotEmpty String ts)  {
-        VideoInfoFile videoInfoFile =videoInfoFileService.getVideoInfoFileByFileId(fileId);
+        // 首先查询正式表
+        VideoInfoFile videoInfoFile = videoInfoFileService.getVideoInfoFileByFileId(fileId);
+        
+        // 如果正式表没有找到，查询投稿表（用于审核预览）
+        VideoInfoFilePost videoInfoFilePost = null;
+        if (videoInfoFile == null) {
+            videoInfoFilePost = videoInfoFilePostService.getVideoInfoFilePostByFileId(fileId);
+            if (videoInfoFilePost != null) {
+                // 将投稿表对象转换为正式表对象
+                videoInfoFile = new VideoInfoFile();
+                videoInfoFile.setFileId(videoInfoFilePost.getFileId());
+                videoInfoFile.setUserId(videoInfoFilePost.getUserId());
+                videoInfoFile.setVideoId(videoInfoFilePost.getVideoId());
+                videoInfoFile.setFileName(videoInfoFilePost.getFileName());
+                videoInfoFile.setFileIndex(videoInfoFilePost.getFileIndex());
+                videoInfoFile.setFileSize(videoInfoFilePost.getFileSize());
+                videoInfoFile.setFilePath(videoInfoFilePost.getFilePath());
+                videoInfoFile.setDuration(videoInfoFilePost.getDuration());
+                log.info("从投稿表找到fileId为{}的视频文件记录，用于审核预览", fileId);
+            }
+        }
+        
+        // 添加空值检查
+        if (videoInfoFile == null) {
+            log.error("未找到fileId为{}的视频文件记录", fileId);
+            response.setStatus(HttpServletResponse.SC_NOT_FOUND);
+            return;
+        }
+        
         String filePath = videoInfoFile.getFilePath();
         readFile(response, filePath+"/"+ts);
     }

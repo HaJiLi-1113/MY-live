@@ -1,15 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-        <groupId>com.easylive</groupId>
-        <artifactId>easylive</artifactId>
+        <groupId>com.mylive</groupId>
+        <artifactId>mylive</artifactId>
         <version>1.0</version>
     </parent>
-    <groupId>com.easylive</groupId>
-    <artifactId>easylive-admin</artifactId>
+    <groupId>com.mylive</groupId>
+    <artifactId>mylive-admin</artifactId>
     <version>1.0</version>
     <packaging>jar</packaging>
 
@@ -22,8 +21,8 @@
 
     <dependencies>
         <dependency>
-            <groupId>com.easylive</groupId>
-            <artifactId>easylive-common</artifactId>
+            <groupId>com.mylive</groupId>
+            <artifactId>mylive-common</artifactId>
             <version>1.0</version>
         </dependency>
 
@@ -35,7 +34,7 @@
                 <artifactId>spring-boot-maven-plugin</artifactId>
                 <version>2.2.6.RELEASE</version>
                 <configuration>
-                    <mainClass>com.easylive.admin.EasyliveAdminRunApplication</mainClass>
+                    <mainClass>com.mylive.admin.MyliveAdminRunApplication</mainClass>
                 </configuration>
             </plugin>
         </plugins>

@@ -47,3 +47,10 @@ log:
 admin:
   account: admin
   password: admin123
+
+es:
+  host:
+    port: 127.0.0.1:9200
+  index:
+    video:
+      name: mylive_video
