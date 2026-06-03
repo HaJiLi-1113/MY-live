@@ -6,13 +6,16 @@
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
-        <module name="easylive-admin" />
-        <module name="easylive-common" />
-        <module name="easylive-web" />
+        <module name="mylive-admin" />
+        <module name="mylive-web" />
+        <module name="mylive-common" />
       </profile>
     </annotationProcessing>
     <bytecodeTargetLevel target="21">
       <module name="easylive" target="1.8" />
+      <module name="easylive-admin" target="17" />
+      <module name="easylive-common" target="17" />
+      <module name="easylive-web" target="17" />
       <module name="mymall-web" target="1.5" />
     </bytecodeTargetLevel>
   </component>
@@ -21,6 +24,9 @@
       <module name="easylive-admin" options="-parameters" />
       <module name="easylive-common" options="-parameters" />
       <module name="easylive-web" options="-parameters" />
+      <module name="mylive-admin" options="-parameters" />
+      <module name="mylive-common" options="-parameters" />
+      <module name="mylive-web" options="-parameters" />
       <module name="mymall-web" options="" />
     </option>
   </component>

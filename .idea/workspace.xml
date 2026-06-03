@@ -1,0 +1,557 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="12ce10b6-db84-4dd7-9964-7e048ec24b00" name="Changes" comment="2026-2-22,成功把失败的项目修好了">
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-admin/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-admin/src/main/java/com/mylive/admin/MyliveAdminRunApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-admin/src/main/java/com/mylive/admin/controller/ABaseController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-admin/src/main/java/com/mylive/admin/controller/AGlobalExceptionHandlerController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-admin/src/main/java/com/mylive/admin/controller/AccountController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-admin/src/main/java/com/mylive/admin/controller/CategoryController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-admin/src/main/java/com/mylive/admin/controller/FileController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-admin/src/main/java/com/mylive/admin/controller/IndexController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-admin/src/main/java/com/mylive/admin/controller/InteractController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-admin/src/main/java/com/mylive/admin/controller/SettingController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-admin/src/main/java/com/mylive/admin/controller/UserController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-admin/src/main/java/com/mylive/admin/controller/VideoInfoController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-admin/src/main/java/com/mylive/admin/interceptor/AppInterceptor.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-admin/src/main/java/com/mylive/admin/interceptor/WebAppConfigurer.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-admin/src/main/resources/application.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-admin/src/main/resources/logback-spring.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-admin/target/classes/application.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-admin/target/classes/com/mylive/admin/MyliveAdminRunApplication.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-admin/target/classes/com/mylive/admin/controller/ABaseController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-admin/target/classes/com/mylive/admin/controller/AGlobalExceptionHandlerController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-admin/target/classes/com/mylive/admin/controller/AccountController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-admin/target/classes/com/mylive/admin/controller/CategoryController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-admin/target/classes/com/mylive/admin/controller/FileController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-admin/target/classes/com/mylive/admin/controller/IndexController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-admin/target/classes/com/mylive/admin/controller/InteractController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-admin/target/classes/com/mylive/admin/controller/UserController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-admin/target/classes/com/mylive/admin/controller/VideoInfoController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-admin/target/classes/com/mylive/admin/interceptor/AppInterceptor.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-admin/target/classes/com/mylive/admin/interceptor/WebAppConfigurer.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-admin/target/classes/logback-spring.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-admin/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/annotation/RecordUserMessage.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/aspect/UserMessageOperactionAspect.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/component/EsSearchComponent.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/component/RedisComponent.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/config/AppConfig.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/config/EsConfiguration.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/constants/Constants.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/dto/CountInfoDto.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/dto/SysSettingDto.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/dto/TokenUserInfoDto.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/dto/UploadFileDto.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/dto/UserCountInfoDto.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/dto/UserMessageCountDto.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/dto/UserMessageExtendDto.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/dto/VideoInfoDto.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/dto/VideoPlayInfoDto.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/enums/CommentTopTypeEnum.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/enums/DateTimePatternEnum.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/enums/MessageReadTypeEnum.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/enums/MessageTypeEnum.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/enums/PageSize.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/enums/ResponseCodeEnum.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/enums/SearchOrderTypeEnum.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/enums/SexStatysEnum.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/enums/StatisticsTypeEnum.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/enums/UserActionTypeEnum.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/enums/UserStatusEnum.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/enums/VideoFileTransferResultEnum.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/enums/VideoFileUpdateTypeEnum.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/enums/VideoOrderTypeEnum.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/enums/VideoRecommendTypeEnum.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/enums/VideoStatusEnum.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/po/CategoryInfo.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/po/SerInfo.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/po/StatisticsInfo.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/po/UserAction.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/po/UserFocus.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/po/UserMessage.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/po/UserVideoSeries.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/po/UserVideoSeriesVideo.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/po/VideoComment.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/po/VideoDanmu.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/po/VideoInfo.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/po/VideoInfoFile.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/po/VideoInfoFilePost.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/po/VideoInfoPost.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/po/VideoPlayHistory.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/query/BaseParam.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/query/CategoryInfoQuery.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/query/SerInfoQuery.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/query/SimplePage.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/query/StatisticsInfoQuery.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/query/UserActionQuery.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/query/UserFocusQuery.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/query/UserMessageQuery.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/query/UserVideoSeriesQuery.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/query/UserVideoSeriesVideoQuery.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/query/VideoCommentQuery.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/query/VideoDanmuQuery.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/query/VideoInfoFilePostQuery.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/query/VideoInfoFileQuery.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/query/VideoInfoPostQuery.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/query/VideoInfoQuery.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/query/VideoPlayHistoryQuery.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/vo/PaginationResultVO.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/vo/ResponseVO.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/vo/UserInfoVO.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/vo/UserVideoSeriesDetailVO.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/vo/VideoCommentResultVO.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/vo/VideoInfoResultVO.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/vo/VideoPostEditInfoVO.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/entity/vo/VideoStatusCountInfoVO.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/exception/BusinessException.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/mappers/BaseMapper.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/mappers/BaseMapperTableSplit.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/mappers/CategoryInfoMapper.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/mappers/SerInfoMapper.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/mappers/StatisticsInfoMapper.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/mappers/UserActionMapper.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/mappers/UserFocusMapper.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/mappers/UserMessageMapper.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/mappers/UserVideoSeriesMapper.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/mappers/UserVideoSeriesVideoMapper.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/mappers/VideoCommentMapper.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/mappers/VideoDanmuMapper.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/mappers/VideoInfoFileMapper.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/mappers/VideoInfoFilePostMapper.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/mappers/VideoInfoMapper.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/mappers/VideoInfoPostMapper.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/mappers/VideoPlayHistoryMapper.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/redis/RedisConfig.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/redis/RedisUtils.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/service/CategoryInfoService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/service/SerInfoService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/service/StatisticsInfoService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/service/UserActionService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/service/UserFocusService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/service/UserMessageService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/service/UserVideoSeriesService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/service/UserVideoSeriesVideoService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/service/VideoCommentService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/service/VideoDanmuService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/service/VideoInfoFilePostService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/service/VideoInfoFileService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/service/VideoInfoPostService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/service/VideoInfoService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/service/VideoPlayHistoryService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/service/impl/CategoryInfoServiceImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/service/impl/SerInfoServiceImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/service/impl/StatisticsInfoServiceImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/service/impl/UserActionServiceImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/service/impl/UserFocusServiceImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/service/impl/UserMessageServiceImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/service/impl/UserVideoSeriesServiceImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/service/impl/UserVideoSeriesVideoServiceImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/service/impl/VideoCommentServiceImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/service/impl/VideoDanmuServiceImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/service/impl/VideoInfoFilePostServiceImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/service/impl/VideoInfoFileServiceImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/service/impl/VideoInfoPostServiceImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/service/impl/VideoInfoServiceImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/service/impl/VideoPlayHistoryServiceImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/utils/CopyTools.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/utils/DateUtil.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/utils/FFmpegUtils.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/utils/JsonUtils.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/utils/ProcessUtils.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/utils/SqlSafeUtils.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/java/com/mylive/utils/StringTools.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/resources/application.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/resources/com/mylive/mappers/CategoryInfoMapper.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/resources/com/mylive/mappers/SerInfoMapper.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/resources/com/mylive/mappers/StatisticsInfoMapper.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/resources/com/mylive/mappers/UserActionMapper.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/resources/com/mylive/mappers/UserFocusMapper.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/resources/com/mylive/mappers/UserMessageMapper.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/resources/com/mylive/mappers/UserVideoSeriesMapper.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/resources/com/mylive/mappers/UserVideoSeriesVideoMapper.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/resources/com/mylive/mappers/VideoCommentMapper.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/resources/com/mylive/mappers/VideoDanmuMapper.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/resources/com/mylive/mappers/VideoInfoFileMapper.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/resources/com/mylive/mappers/VideoInfoFilePostMapper.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/resources/com/mylive/mappers/VideoInfoMapper.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/resources/com/mylive/mappers/VideoInfoPostMapper.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/resources/com/mylive/mappers/VideoPlayHistoryMapper.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/src/main/resources/logback-spring.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/application.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/annotation/RecordUserMessage.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/aspect/UserMessageOperactionAspect.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/component/EsSearchComponent.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/component/RedisComponent.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/config/AppConfig.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/config/EsConfiguration.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/constants/Constants.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/dto/CountInfoDto.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/dto/SysSettingDto.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/dto/TokenUserInfoDto.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/dto/UploadFileDto.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/dto/UserCountInfoDto.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/dto/UserMessageCountDto.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/dto/UserMessageExtendDto.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/dto/VideoInfoDto.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/dto/VideoPlayInfoDto.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/enums/CommentTopTypeEnum.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/enums/DateTimePatternEnum.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/enums/MessageReadTypeEnum.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/enums/MessageTypeEnum.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/enums/PageSize.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/enums/ResponseCodeEnum.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/enums/SearchOrderTypeEnum.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/enums/SexStatysEnum.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/enums/StatisticsTypeEnum.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/enums/UserActionTypeEnum.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/enums/UserStatusEnum.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/enums/VideoFileTransferResultEnum.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/enums/VideoFileUpdateTypeEnum.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/enums/VideoOrderTypeEnum.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/enums/VideoRecommendTypeEnum.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/enums/VideoStatusEnum.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/po/CategoryInfo.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/po/SerInfo.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/po/StatisticsInfo.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/po/UserAction.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/po/UserFocus.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/po/UserMessage.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/po/UserVideoSeries.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/po/UserVideoSeriesVideo.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/po/VideoComment.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/po/VideoDanmu.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/po/VideoInfo.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/po/VideoInfoFile.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/po/VideoInfoFilePost.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/po/VideoInfoPost.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/po/VideoPlayHistory.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/query/BaseParam.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/query/CategoryInfoQuery.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/query/SerInfoQuery.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/query/SimplePage.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/query/StatisticsInfoQuery.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/query/UserActionQuery.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/query/UserFocusQuery.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/query/UserMessageQuery.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/query/UserVideoSeriesQuery.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/query/UserVideoSeriesVideoQuery.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/query/VideoCommentQuery.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/query/VideoDanmuQuery.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/query/VideoInfoFilePostQuery.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/query/VideoInfoFileQuery.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/query/VideoInfoPostQuery.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/query/VideoInfoQuery.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/query/VideoPlayHistoryQuery.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/vo/PaginationResultVO.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/vo/ResponseVO.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/vo/UserInfoVO.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/vo/UserVideoSeriesDetailVO.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/vo/VideoCommentResultVO.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/vo/VideoInfoResultVO.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/vo/VideoPostEditInfoVO.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/entity/vo/VideoStatusCountInfoVO.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/exception/BusinessException.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/mappers/BaseMapper.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/mappers/BaseMapperTableSplit.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/mappers/CategoryInfoMapper.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/mappers/CategoryInfoMapper.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/mappers/SerInfoMapper.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/mappers/SerInfoMapper.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/mappers/StatisticsInfoMapper.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/mappers/StatisticsInfoMapper.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/mappers/UserActionMapper.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/mappers/UserActionMapper.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/mappers/UserFocusMapper.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/mappers/UserFocusMapper.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/mappers/UserMessageMapper.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/mappers/UserMessageMapper.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/mappers/UserVideoSeriesMapper.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/mappers/UserVideoSeriesMapper.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/mappers/UserVideoSeriesVideoMapper.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/mappers/UserVideoSeriesVideoMapper.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/mappers/VideoCommentMapper.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/mappers/VideoCommentMapper.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/mappers/VideoDanmuMapper.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/mappers/VideoDanmuMapper.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/mappers/VideoInfoFileMapper.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/mappers/VideoInfoFileMapper.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/mappers/VideoInfoFilePostMapper.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/mappers/VideoInfoFilePostMapper.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/mappers/VideoInfoMapper.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/mappers/VideoInfoMapper.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/mappers/VideoInfoPostMapper.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/mappers/VideoInfoPostMapper.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/mappers/VideoPlayHistoryMapper.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/mappers/VideoPlayHistoryMapper.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/redis/RedisConfig.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/redis/RedisUtils.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/service/CategoryInfoService.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/service/SerInfoService.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/service/StatisticsInfoService.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/service/UserActionService.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/service/UserFocusService.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/service/UserMessageService.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/service/UserVideoSeriesService.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/service/UserVideoSeriesVideoService.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/service/VideoCommentService.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/service/VideoDanmuService.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/service/VideoInfoFilePostService.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/service/VideoInfoFileService.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/service/VideoInfoPostService.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/service/VideoInfoService.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/service/VideoPlayHistoryService.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/service/impl/CategoryInfoServiceImpl.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/service/impl/SerInfoServiceImpl.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/service/impl/StatisticsInfoServiceImpl.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/service/impl/UserActionServiceImpl.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/service/impl/UserFocusServiceImpl.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/service/impl/UserMessageServiceImpl.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/service/impl/UserVideoSeriesServiceImpl.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/service/impl/UserVideoSeriesVideoServiceImpl.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/service/impl/VideoCommentServiceImpl.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/service/impl/VideoDanmuServiceImpl.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/service/impl/VideoInfoFilePostServiceImpl.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/service/impl/VideoInfoFileServiceImpl.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/service/impl/VideoInfoPostServiceImpl.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/service/impl/VideoInfoServiceImpl.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/service/impl/VideoPlayHistoryServiceImpl.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/utils/CopyTools.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/utils/DateUtil$1.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/utils/DateUtil.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/utils/FFmpegUtils.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/utils/JsonUtils.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/utils/ProcessUtils$PrintStream.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/utils/ProcessUtils$ProcessKiller.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/utils/ProcessUtils.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/com/mylive/utils/StringTools.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/classes/logback-spring.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-common/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/src/main/java/com/mylive/web/InitRun.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/src/main/java/com/mylive/web/MyliveWebRunApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/src/main/java/com/mylive/web/annotation/GlobalInterceptor.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/src/main/java/com/mylive/web/aspect/GlobalOperactionAspect.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/src/main/java/com/mylive/web/component/RedisKeyExpireationListener.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/src/main/java/com/mylive/web/controller/ABaseController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/src/main/java/com/mylive/web/controller/AGlobalExceptionHandlerController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/src/main/java/com/mylive/web/controller/AccountController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/src/main/java/com/mylive/web/controller/CategoryController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/src/main/java/com/mylive/web/controller/FileController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/src/main/java/com/mylive/web/controller/SysSettingController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/src/main/java/com/mylive/web/controller/UHomeController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/src/main/java/com/mylive/web/controller/UHomeVideoSeriesController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/src/main/java/com/mylive/web/controller/UcenterInteractionController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/src/main/java/com/mylive/web/controller/UcenterStatisicsController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/src/main/java/com/mylive/web/controller/UcenterVideoPostController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/src/main/java/com/mylive/web/controller/UserActionController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/src/main/java/com/mylive/web/controller/UserMessageController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/src/main/java/com/mylive/web/controller/VideoCommentController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/src/main/java/com/mylive/web/controller/VideoController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/src/main/java/com/mylive/web/controller/VideoDanmuController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/src/main/java/com/mylive/web/controller/VideoPlayHistoryController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/src/main/java/com/mylive/web/task/ExecuteQueueTask.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/src/main/java/com/mylive/web/task/SysTask.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/src/main/resources/application.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/src/main/resources/logback-spring.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/target/classes/application.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/target/classes/com/mylive/web/InitRun.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/target/classes/com/mylive/web/MyliveWebRunApplication.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/target/classes/com/mylive/web/annotation/GlobalInterceptor.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/target/classes/com/mylive/web/aspect/GlobalOperactionAspect.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/target/classes/com/mylive/web/component/RedisKeyExpireationListener.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/target/classes/com/mylive/web/controller/ABaseController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/target/classes/com/mylive/web/controller/AGlobalExceptionHandlerController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/target/classes/com/mylive/web/controller/AccountController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/target/classes/com/mylive/web/controller/CategoryController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/target/classes/com/mylive/web/controller/FileController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/target/classes/com/mylive/web/controller/SysSettingController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/target/classes/com/mylive/web/controller/UHomeController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/target/classes/com/mylive/web/controller/UHomeVideoSeriesController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/target/classes/com/mylive/web/controller/UcenterInteractionController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/target/classes/com/mylive/web/controller/UcenterStatisicsController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/target/classes/com/mylive/web/controller/UcenterVideoPostController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/target/classes/com/mylive/web/controller/UserActionController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/target/classes/com/mylive/web/controller/UserMessageController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/target/classes/com/mylive/web/controller/VideoCommentController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/target/classes/com/mylive/web/controller/VideoController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/target/classes/com/mylive/web/controller/VideoDanmuController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/target/classes/com/mylive/web/controller/VideoPlayHistoryController.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/target/classes/com/mylive/web/task/ExecuteQueueTask.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/target/classes/com/mylive/web/task/SysTask.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mylive-web/target/classes/logback-spring.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/mylive" />
+    <option name="ROOT_SYNC" value="DONT_SYNC" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="customMavenHome" value="E:\Develop\Maven\apache-maven-3.9.11" />
+        <option name="mavenHomeTypeForPersistence" value="CUSTOM" />
+        <option name="userSettingsFile" value="E:\Develop\Maven\apache-maven-3.9.11\conf\settings.xml" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="MavenRunner">
+    <option name="jreName" value="21" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="39yBCJeyNeIqsgtOULif7TqDNwb" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;Spring Boot.EasyMallWebApplication.executor&quot;: &quot;Debug&quot;,
+    &quot;Spring Boot.MyliveAdminRunApplication.executor&quot;: &quot;Debug&quot;,
+    &quot;Spring Boot.MyliveWebRunApplication.executor&quot;: &quot;Debug&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;E:/code/workspace/mylive-java&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;run.configurations.included.in.services&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;Qoder&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="ReactorSettings">
+    <option name="notificationShown" value="true" />
+  </component>
+  <component name="RunDashboard">
+    <option name="configurationTypes">
+      <set>
+        <option value="MicronautRunConfigurationType" />
+        <option value="QuarkusRunConfigurationType" />
+        <option value="SpringBootApplicationConfigurationType" />
+      </set>
+    </option>
+  </component>
+  <component name="RunManager" selected="Spring Boot.MyliveAdminRunApplication">
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="easylive-common" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="easylive-common" />
+      <option name="filePath" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MyliveAdminRunApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="mylive-admin" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.mylive.admin.MyliveAdminRunApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MyliveWebRunApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="mylive-web" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.mylive.web.MyliveWebRunApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9f38398b9061-18abd8497189-intellij.indexing.shared.core-IU-241.14494.240" />
+        <option value="bundled-js-predefined-1d06a55b98c1-74d2a5396914-JavaScript-IU-241.14494.240" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="12ce10b6-db84-4dd7-9964-7e048ec24b00" name="Changes" comment="" />
+      <created>1771658301624</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1771658301624</updated>
+      <workItem from="1771658303446" duration="1122000" />
+      <workItem from="1771659438064" duration="1190000" />
+      <workItem from="1771661669148" duration="5526000" />
+      <workItem from="1771677719798" duration="12297000" />
+      <workItem from="1771695645480" duration="9171000" />
+      <workItem from="1771734011951" duration="4227000" />
+      <workItem from="1771738344403" duration="6616000" />
+      <workItem from="1771952904440" duration="451000" />
+      <workItem from="1771953368147" duration="471000" />
+      <workItem from="1771953850559" duration="819000" />
+      <workItem from="1771954689164" duration="4691000" />
+      <workItem from="1772014077869" duration="32000" />
+      <workItem from="1772014128717" duration="247000" />
+      <workItem from="1772014419118" duration="183000" />
+      <workItem from="1780389890223" duration="1251000" />
+      <workItem from="1780459384376" duration="690000" />
+    </task>
+    <task id="LOCAL-00001" summary="2026-2-22,成功把失败的项目修好了">
+      <option name="closed" value="true" />
+      <created>1771742478499</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1771742478499</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="2026-2-22,成功把失败的项目修好了" />
+    <option name="LAST_COMMIT_MESSAGE" value="2026-2-22,成功把失败的项目修好了" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>
